@@ -1,0 +1,19 @@
+{
+  "name": "bhaktirasamrta",
+  "version": "1.0.0",
+  "description": "Bhaktirasamrta Content Management System",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix frontend/frontend\" \"npm run dev --prefix frontend/backend\"",
+    "start": "concurrently \"npm run preview --prefix frontend/frontend\" \"npm start --prefix frontend/backend\"",
+    "build": "npm run build --prefix frontend/frontend",
+    "install:frontend": "npm install --prefix frontend/frontend",
+    "install:backend": "npm install --prefix frontend/backend",
+    "install:all": "npm run install:frontend && npm run install:backend"
+  },
+  "keywords": ["bhakti", "content-management", "multilingual", "awadhi", "hindi", "sanskrit"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
